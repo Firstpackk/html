@@ -1,100 +1,103 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
+<head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Заголовок страницы</title>
-    
-    <!-- Bootstrap CSS -->
+    <title>123</title>
+ 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="./styles/style.css">
+    <style>
+        .blue-header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .green-cell {
+            background-color: #28a745;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #1e7e34;
+            min-height: 100px;
+        }
+        .big-green {
+            background-color: #20c997;
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .no-gutters {
+            --bs-gutter-x: 0;
+            margin-right: 0;
+            margin-left: 0;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
 
-    <meta property="og:title" content="Заголовок страницы в OG">
-    <meta property="og:description" content="Описание страницы в OG">
-    <meta property="og:image" content="https://example.com/image.jpg">
-    <meta property="og:url" content="https://example.com/">
-  </head>
-  <body>
-    <header class="bg-primary text-white py-4">
-      <div class="container">
-        <h1 class="display-4">Личный сайт</h1>
-        <p class="lead">Который сделан на основе готового шаблона</p>
-        <nav>
-          <ul class="nav">
-            <li class="nav-item"><a class="nav-link text-light" href="index.html">Эта страница</a></li>
-            <li class="nav-item"><a class="nav-link text-light" href="catalog.html">Другая страница</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-    
-    <main class="container my-5">
-      <article>
-        <section class="mb-5">
-          <h2 class="text-success mb-3">Первая секция</h2>
-          <p>Она обо мне</p>
-          <img src="images/image.png" alt="Человек и пароход" class="img-fluid rounded shadow mb-3">
-          <p>Но может быть и о семантике, я пока не решил.</p>
-          <button class="btn btn-primary mt-2" onclick="showAlert()">Нажми меня</button>
-        </section>
-        
-        <section class="mb-5">
-          <h2 class="text-success mb-3">Вторая секция</h2>
-          <p>Она тоже обо мне</p>
-          <div class="card">
-            <div class="card-body">
-              <h5 class="card-title">Карточка Bootstrap</h5>
-              <p class="card-text">Пример использования компонентов Bootstrap</p>
-            </div>
-          </div>
-        </section>
-        
-        <section class="mb-5">
-          <h2 class="text-success mb-3">И третья</h2>
-          <p>Вы уже должны были начать догадываться.</p>
-          
-          <div class="row">
-            <div class="col-md-4 mb-3">
-              <div class="card">
-                <div class="card-body text-center">
-                  <h5>Элемент 1</h5>
-                  <p>Описание первого элемента</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4 mb-3">
-              <div class="card">
-                <div class="card-body text-center">
-                  <h5>Элемент 2</h5>
-                  <p>Описание второго элемента</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4 mb-3">
-              <div class="card">
-                <div class="card-body text-center">
-                  <h5>Элемент 3</h5>
-                  <p>Описание третьего элемента</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      </article>
-    </main>
-    
-    <footer class="bg-dark text-white py-4 mt-5">
-      <div class="container">
-        <p class="mb-0">Сюда бы я вписал информацию об авторе и ссылки на другие сайты</p>
-        <div class="mt-2">
-          <button class="btn btn-outline-light btn-sm" onclick="scrollToTop()">Наверх</button>
+    <div class="container-fluid blue-header">
+        <div class="container">
+            <h1>Заголовок сайта</h1>
+            <p>Текст в синей шапке</p>
         </div>
-      </div>
-    </footer>
+    </div>
 
-    <!-- Bootstrap JS и зависимости -->
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
-    <script src="./scripts/script.js"></script>
-  </body>
+   
+    <div class="container section">
+        <div class="row no-gutters">
+            <div class="col">
+                <div class="green-cell"></div>
+            </div>
+            <div class="col">
+                <div class="green-cell"></div>
+            </div>
+            <div class="col">
+                <div class="green-cell"></div>
+            </div>
+        </div>
+    </div>
+
+ 
+    <div class="container section">
+        <div class="row">
+            <div class="col">
+                <div class="big-green">
+                  
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="container-fluid section">
+        <div class="row">
+            <div class="col">
+                <div class="green-cell"></div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="container section">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="green-cell"></div>
+            </div>
+            <div class="col-md-4">
+                <div class="green-cell"></div>
+            </div>
+            <div class="col-md-4">
+                <div class="green-cell"></div>
+            </div>
+        </div>
+    </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>
